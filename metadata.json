@@ -1,0 +1,6 @@
+{
+  "name": "CodeAlpha Full-Stack Suite",
+  "description": "Three complete full-stack applications—E-commerce Store, Social Media Platform, and Real-Time Project Management Tool—with standalone GitHub repository downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
